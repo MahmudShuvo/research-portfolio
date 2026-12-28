@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>Mahmudul Hassan Shuvo</title>
-<meta name="claude:search" content="Academic portfolio of Mahmudul Hassan Shuvo, a computer science graduate of BRAC University working in deep learning and computer vision. Lists three IEEE conference papers with methods, DOIs and BibTeX, undergraduate thesis results as bar charts, software work, education and contact. Green and white with a portrait. Also: research homepage, academic CV site.">
+<meta name="claude:search" content="Academic portfolio of Mahmudul Hassan Shuvo, a computer science graduate of BRAC University working in deep learning and computer vision. Lists three IEEE conference papers with methods, DOIs and BibTeX, undergraduate thesis results as bar charts, software work, education and contact. Blue and white with a graduation photo. Also: research homepage, academic CV site.">
 <meta name="description" content="Mahmudul Hassan Shuvo, BRAC University computer science graduate. Three IEEE conference papers in deep learning and computer vision.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5a31'/%3E%3Cpath d='M7 24V8l9 10 9-10v16' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b4697'/%3E%3Cpath d='M7 24V8l9 10 9-10v16' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a12);--ink:light-dark(#0e2117,#eef6f0);--soft:light-dark(#4a5c51,#a9bdb0);--line:light-dark(#cfdcd3,#274133);--tint:light-dark(#e6f2ea,#143022);--link:light-dark(#0a5c31,#7fdca6);--grass:#0b5a31;--sun:#ffd21f;--night:#07301b}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1424);--ink:light-dark(#0c1a2e,#edf3fb);--soft:light-dark(#46566c,#a8b8cd);--line:light-dark(#cbd7e6,#263a55);--tint:light-dark(#e4eefb,#14263f);--link:light-dark(#0a4fae,#8ec1ff);--gown:#0b4697;--sun:#ffd21f;--night:#062a5e}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
@@ -21,17 +21,18 @@ img{display:block;max-width:100%;height:auto}
 a{color:var(--link);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .band{padding:clamp(36px,5vw,60px) max(20px,calc((100vw - 1080px)/2))}
-.green{background:var(--grass);color:#fff}.green a{color:#fff}
+.blue{background:var(--gown);color:#fff}.blue a{color:#fff}
 .soft{color:var(--soft)}
 .go{display:flex;flex-wrap:wrap;gap:0 20px}
 .go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 
-.hero{padding-top:0}
+.hero{position:relative;padding-top:0}
+.hero>div,.hero>nav{width:53%}
 nav{display:flex;flex-wrap:wrap;gap:0 22px;padding-block:10px}
 nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
-.intro{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding-top:14px}
-.intro p{font-size:19px;max-width:36em;margin-top:16px}
-.intro img{width:100%;aspect-ratio:1/1.12;object-fit:cover;object-position:top;border-radius:8px}
+.intro{display:flex;flex-direction:column;justify-content:center;min-height:min(540px,42vw)}
+.intro p{font-size:19px;max-width:33em;margin-top:16px}
+.hero img{position:absolute;inset:0 0 0 auto;width:45%;height:100%;object-fit:cover;object-position:66% 0}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .acts a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--night)}
 .acts a:first-child{background:var(--sun);color:#14210f}.acts a:hover{filter:brightness(1.1)}
@@ -45,6 +46,7 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decor
 .flow{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px}
 .flow li{position:relative;background:var(--tint);border-radius:6px;padding:7px 12px;font-size:15px;font-weight:500}
 .flow li:not(:last-child)::after{content:"→";position:absolute;right:-21px;color:var(--soft)}
+.go details[open]{flex-basis:100%}
 details summary{min-height:44px;display:inline-flex;align-items:center;cursor:pointer;font-weight:600;color:var(--link);text-decoration:underline;text-underline-offset:3px}
 pre{margin:0;overflow-x:auto;background:var(--tint);border-radius:6px;padding:14px;font:14px/1.5 Consolas,Menlo,monospace}
 
@@ -54,7 +56,7 @@ pre{margin:0;overflow-x:auto;background:var(--tint);border-radius:6px;padding:14
 .bars{margin-top:12px}
 .bars li{display:grid;grid-template-columns:142px minmax(0,1fr) 52px;gap:10px;align-items:center;padding:5px 0;font-size:16px}
 .bars i{display:block;height:18px;background:rgb(255 255 255/.16);border-radius:3px}
-.bars i::before{content:"";display:block;height:100%;width:var(--v);background:#a9dcbd;border-radius:3px}
+.bars i::before{content:"";display:block;height:100%;width:var(--v);background:#a9cff8;border-radius:3px}
 .bars .top i::before{background:var(--sun)}.bars .top{font-weight:600}
 .bars span:last-child{text-align:end;font-variant-numeric:tabular-nums}
 .thesis .lead+.lead{margin-top:8px}.thesis b{font-weight:600}.charts p{margin-top:8px}.next{margin-top:20px}.thesis summary{color:#fff}.thesis pre{background:var(--night)}
@@ -62,27 +64,26 @@ pre{margin:0;overflow-x:auto;background:var(--tint);border-radius:6px;padding:14
 .time{margin-top:18px}
 .time>li{padding:13px 0;border-top:1px solid var(--line)}
 .time b{display:block;font-weight:600}
-.dated>li{display:grid;grid-template-columns:100px minmax(0,1fr);gap:16px}
+.dated>li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px}
 time{font-weight:600;color:var(--link)}
 .about{margin-top:18px}
 .mail{display:inline-block;margin-top:16px;font:700 clamp(25px,4.6vw,42px)/1.1 "Barlow Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}
 footer p{margin-top:10px;max-width:60ch}
-@media(max-width:680px){.intro,.charts,.two{grid-template-columns:minmax(0,1fr)}.intro img{width:min(62%,240px);order:-1}nav{gap:0 13px;font-size:15px}.pubs>li{grid-template-columns:minmax(0,1fr)}.bars li{grid-template-columns:128px minmax(0,1fr) 50px}}
+@media(max-width:860px){.hero{padding-top:0;display:flex;flex-direction:column}.hero>div,.hero>nav{width:auto}.hero img{position:static;order:-1;width:100vw;max-width:none;margin-inline:-20px;height:auto;aspect-ratio:1.12;object-position:50% 15%}.intro{min-height:0;padding-top:6px}}
+@media(max-width:680px){.charts,.two{grid-template-columns:minmax(0,1fr)}nav{gap:0 13px;font-size:15px}.pubs>li{grid-template-columns:minmax(0,1fr)}.bars li{grid-template-columns:128px minmax(0,1fr) 50px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="band green hero">
+<header class="band blue hero">
   <nav aria-label="Sections"><a href="#publications">Publications</a><a href="#thesis">Thesis</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   <div class="intro">
-    <div>
       <h1>Mahmudul Hassan Shuvo</h1>
       <p>I’m a computer science graduate of BRAC University with three IEEE conference papers in deep learning, covering autism detection from facial images, image captioning, and visual orientation matching. I publish as Mahmudul Hassan.</p>
       <p>I work as a software QA engineer at Enosis Solutions in Dhaka, and I’d like to talk about research opportunities in machine learning and computer vision.</p>
       <div class="acts"><a href="#publications">Read the papers</a><a href="https://scholar.google.com/citations?user=w-OlwzEAAAAJ&amp;hl=en">Google Scholar</a><a href="https://ieeexplore.ieee.org/author/37089710276">IEEE Xplore</a></div>
-    </div>
-    <img src="img/shuvo.jpg" width="720" height="870" alt="Portrait of Mahmudul Hassan Shuvo">
   </div>
+  <img src="img/graduation.jpg" width="1300" height="1282" alt="Mahmudul in a blue graduation gown, throwing a cap into the sky">
 </header>
 
 <main>
@@ -95,7 +96,7 @@ footer p{margin-top:10px;max-width:60ch}
       <p class="soft">International Conference on Electrical, Computer and Communication Engineering (ECCE), Chittagong, Bangladesh</p>
       <p>Predicts whether two objects point the same way, a CAPTCHA type the paper describes as previously unsolved. The dataset was purpose-built, collected with Playwright and annotated in Django. The model reached 98.83% accuracy.</p>
       <ul class="flow" aria-label="Method"><li>Image pair</li><li>Siamese network, contrastive loss</li><li>Learned distance</li><li>Aligned or not</li></ul>
-      <div class="go"><a href="https://doi.org/10.1109/ECCE64574.2025.11013318">Read on IEEE Xplore</a></div>
+      <div class="go"><a href="https://doi.org/10.1109/ECCE64574.2025.11013318">Read on IEEE Xplore</a>
       <details><summary>BibTeX</summary><pre>@inproceedings{samsuddin2025matchkey,
   title     = {A deep-learning-based approach for object orientation estimation to solve {MatchKey} {CAPTCHA} using a {Siamese} Neural Network},
   author    = {Samsuddin, Muhammad and Sanaullah, Mohammad and Hassan, Mahmudul},
@@ -103,39 +104,39 @@ footer p{margin-top:10px;max-width:60ch}
   year      = {2025},
   pages     = {1--6},
   doi       = {10.1109/ECCE64574.2025.11013318}
-}</pre></details></div></li>
+}</pre></details></div></div></li>
     <li><span class="yr">2024</span><div>
       <h3>Comparative Study of Deep Learning Models for Autism Diagnosis in Children Using Image Analysis</h3>
       <p class="soft by"><b>Mahmudul Hassan</b>, Tania Sultana Tamanna, Razin Sumyta Monsoor, Shehrin Hoque, Rageeb Mohammad Ridwan, Md. Ashraful Alam</p>
       <p class="soft">IEEE International Women in Engineering Conference on Electrical and Computer Engineering (WIECON-ECE), Chennai, India</p>
       <p>First-author paper. Compares VGG16, VGG19, MobileNet and EfficientNetB4, each pretrained on large image sets and refined on children’s facial images, to find which best supports early autism detection.</p>
       <ul class="flow" aria-label="Method"><li>Facial image</li><li>Pretrained CNN</li><li>Refined on autism data</li><li>Model comparison</li></ul>
-      <div class="go"><a href="https://doi.org/10.1109/WIECON-ECE64149.2024.10914940">Read on IEEE Xplore</a><a href="https://github.com/MahmudShuvo/Autism-Detection-Deep-Learning-Models-for-Image-Dataset-and-Machine-Learning-for-Behavior-Dataset-">Code</a></div>
+      <div class="go"><a href="https://doi.org/10.1109/WIECON-ECE64149.2024.10914940">Read on IEEE Xplore</a><a href="https://github.com/MahmudShuvo/Autism-Detection-Deep-Learning-Models-for-Image-Dataset-and-Machine-Learning-for-Behavior-Dataset-">Code</a>
       <details><summary>BibTeX</summary><pre>@inproceedings{hassan2024autism,
   title     = {Comparative Study of Deep Learning Models for Autism Diagnosis in Children Using Image Analysis},
   author    = {Hassan, Mahmudul and Tamanna, Tania Sultana and Monsoor, Razin Sumyta and Hoque, Shehrin and Ridwan, Rageeb Mohammad and Alam, Md. Ashraful},
   booktitle = {2024 IEEE International Women in Engineering (WIE) Conference on Electrical and Computer Engineering (WIECON-ECE)},
   year      = {2024},
   doi       = {10.1109/WIECON-ECE64149.2024.10914940}
-}</pre></details></div></li>
+}</pre></details></div></div></li>
     <li><span class="yr">2023</span><div>
       <h3>Automated Image Caption Generation using Deep Learning</h3>
       <p class="soft by">Mahmudul Hasan, Sara Jerin Prithila, Tamim Al Ahasan, <b>Mahmudul Hassan</b>, Abid Hossain, Sania Azhmee Bhuiyan, Annajiat Alim Rasel</p>
       <p class="soft">26th International Conference on Computer and Information Technology (ICCIT)</p>
       <p>Combines a convolutional network that reads the image with an LSTM that writes the caption, trained on the Flickr8k dataset. One use is describing images for people with visual impairments.</p>
       <ul class="flow" aria-label="Method"><li>Photo</li><li>VGG16 features</li><li>LSTM</li><li>Caption</li></ul>
-      <div class="go"><a href="https://doi.org/10.1109/ICCIT60459.2023.10441058">Read on IEEE Xplore</a><a href="https://github.com/MahmudShuvo/Image-captioning-using-Deep-Learning">Code</a></div>
+      <div class="go"><a href="https://doi.org/10.1109/ICCIT60459.2023.10441058">Read on IEEE Xplore</a><a href="https://github.com/MahmudShuvo/Image-captioning-using-Deep-Learning">Code</a>
       <details><summary>BibTeX</summary><pre>@inproceedings{hasan2023caption,
   title     = {Automated Image Caption Generation using Deep Learning},
   author    = {Hasan, Mahmudul and Prithila, Sara Jerin and Al Ahasan, Tamim and Hassan, Mahmudul and Hossain, Abid and Bhuiyan, Sania Azhmee and Alim Rasel, Annajiat},
   booktitle = {2023 26th International Conference on Computer and Information Technology (ICCIT)},
   year      = {2023},
   doi       = {10.1109/ICCIT60459.2023.10441058}
-}</pre></details></div></li>
+}</pre></details></div></div></li>
   </ol>
 </section>
 
-<section class="band green thesis" id="thesis">
+<section class="band blue thesis" id="thesis">
   <h2>Undergraduate thesis</h2>
   <h3 class="lead">Enhancing autism detection through machine learning models focusing on behavioral analysis</h3>
   <p class="lead">Tania Sultana Tamanna, <b>Mahmudul Hassan</b>, Razin Sumyta Monsoor, Shehrin Hoque and Rageeb Mohammad Ridwan. Supervised by Dr. Md. Ashraful Alam, BRAC University, May 2024.</p>
@@ -152,7 +153,7 @@ footer p{margin-top:10px;max-width:60ch}
       <h3 class="next">What comes next</h3>
       <p>We found no images matching the people in the behavioural data. The thesis proposes collecting both from the same individuals, with better representation of Asian children.</p></div>
   </div>
-  <div class="go"><a href="https://dspace.bracu.ac.bd/items/7ad3c74b-f186-486b-a335-15d57d07863d">Read the thesis at BRAC University</a></div>
+  <div class="go"><a href="https://dspace.bracu.ac.bd/items/7ad3c74b-f186-486b-a335-15d57d07863d">Read the thesis at BRAC University</a>
   <details><summary>BibTeX</summary><pre>@thesis{tamanna2024autism,
   title       = {Enhancing autism detection through machine learning models focusing on behavioral analysis},
   author      = {Tamanna, Tania Sultana and Hassan, Mahmudul and Monsoor, Razin Sumyta and Hoque, Shehrin and Ridwan, Rageeb Mohammad},
@@ -160,14 +161,15 @@ footer p{margin-top:10px;max-width:60ch}
   institution = {BRAC University},
   year        = {2024},
   url         = {http://hdl.handle.net/10361/24614}
-}</pre></details>
+}</pre></details></div>
 </section>
 
 <section class="band two" id="experience">
   <div><h2>Education and experience</h2>
     <ol class="time dated">
       <li><time>Now</time><div><b>Software QA engineer</b>Enosis Solutions, Dhaka</div></li>
-      <li><time>2024</time><div><b>Front-end intern</b>Banizzik.com. React and Tailwind CSS.</div></li>
+      <li><time>Nov 2024 –<br>Jan 2025</time><div><b>Intern</b>Truck Lagbe</div></li>
+      <li><time>Feb – May 2024</time><div><b>Front-end intern</b>Banizzik.com. React and Tailwind CSS.</div></li>
       <li><time>2020–2024</time><div><b>BSc in Computer Science</b>BRAC University</div></li>
       <li><time>2017–2019</time><div><b>HSC in Science, GPA 4.92</b>BAF Shaheen College, Dhaka</div></li>
     </ol>
@@ -183,7 +185,7 @@ footer p{margin-top:10px;max-width:60ch}
 </section>
 </main>
 
-<footer class="band green" id="contact">
+<footer class="band blue" id="contact">
   <h2>Get in touch</h2><p>I’d be glad to discuss any of these papers, or how I could contribute to your group’s work.</p>
   <a class="mail" href="mailto:mhshuvo503948@gmail.com">mhshuvo503948@gmail.com</a>
   <div class="go"><a href="https://scholar.google.com/citations?user=w-OlwzEAAAAJ&amp;hl=en">Google Scholar</a><a href="https://ieeexplore.ieee.org/author/37089710276">IEEE Xplore</a><a href="https://www.linkedin.com/in/mahmudulhassanshuvo/">LinkedIn</a><a href="https://github.com/MahmudShuvo">GitHub</a></div>
