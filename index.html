@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Mahmudul Hassan Shuvo</title>
-<meta name="claude:search" content="Academic portfolio of Mahmudul Hassan Shuvo, a computer science graduate of BRAC University working in deep learning and computer vision. Lists three IEEE conference papers with methods, DOIs and BibTeX, undergraduate thesis results as bar charts, coursework, software testing work, education and contact. Blue and white with a graduation photo. Also: research homepage, academic CV site.">
-<meta name="description" content="Mahmudul Hassan Shuvo, BRAC University computer science graduate. Three IEEE conference papers in deep learning and computer vision.">
+<meta name="claude:search" content="Academic portfolio of Mahmudul Hassan Shuvo, a prospective PhD student in reliable AI and computer vision. Lists three IEEE conference papers with methods, DOIs and BibTeX, undergraduate thesis results as bar charts, coursework, software testing work, education and contact. Blue and white with a graduation photo. Also: research homepage, academic CV site.">
+<meta name="description" content="Mahmudul Hassan Shuvo, prospective PhD student in reliable AI, computer vision and medical imaging. Three IEEE conference papers in deep learning and computer vision.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b4697'/%3E%3Cpath d='M7 24V8l9 10 9-10v16' fill='none' stroke='%23fff' stroke-width='3.5'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
@@ -37,12 +37,16 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decor
 .acts a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--night)}
 .acts a:first-child{background:var(--sun);color:#14210f}.acts a:hover{filter:brightness(1.1)}
 
+.interests{background:var(--tint);padding-block:32px}
+.interests ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 32px;margin-top:16px}
+.interests b{display:block;font-weight:600;font-size:19px}
 .pubs{margin-top:22px}
 .pubs>li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:6px 24px;padding:26px 0;border-top:3px solid var(--ink)}
 .pubs>li+li{border-top:1px solid var(--line)}
 .yr{font:700 34px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--link)}
 .pubs p{margin-top:8px;max-width:72ch}
-.by b{font-weight:600;color:var(--ink);box-shadow:inset 0 -.45em 0 light-dark(#ffe68a,#5c4d00)}
+.pubs p>b{font-weight:600}
+.pubs .by b{font-weight:600;color:var(--ink);box-shadow:inset 0 -.45em 0 light-dark(#ffe68a,#5c4d00)}
 .flow{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px}
 .flow li{position:relative;background:var(--tint);border-radius:6px;padding:7px 12px;font-size:15px;font-weight:500}
 .flow li:not(:last-child)::after{content:"→";position:absolute;right:-21px;color:var(--soft)}
@@ -69,7 +73,7 @@ time{font-weight:600;color:var(--link)}
 .about{margin-top:18px}
 .mail{display:inline-block;margin-top:16px;font:700 clamp(25px,4.6vw,42px)/1.1 "Barlow Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}
 footer p{margin-top:10px;max-width:60ch}
-@media(max-width:860px){.hero{padding-top:0;display:flex;flex-direction:column}.hero>div,.hero>nav{width:auto}.hero img{position:static;order:-1;width:100vw;max-width:none;margin-inline:-20px;height:auto;aspect-ratio:1.12;object-position:50% 15%}.intro{min-height:0;padding-top:6px}}
+@media(max-width:860px){.interests ul{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:0;display:flex;flex-direction:column}.hero>div,.hero>nav{width:auto}.hero img{position:static;order:-1;width:100vw;max-width:none;margin-inline:-20px;height:auto;aspect-ratio:1.12;object-position:50% 15%}.intro{min-height:0;padding-top:6px}}
 @media(max-width:680px){.charts,.two{grid-template-columns:minmax(0,1fr)}nav{gap:0 13px;font-size:15px}.pubs>li{grid-template-columns:minmax(0,1fr)}.bars li{grid-template-columns:128px minmax(0,1fr) 50px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -79,14 +83,19 @@ footer p{margin-top:10px;max-width:60ch}
   <nav aria-label="Sections"><a href="#publications">Publications</a><a href="#thesis">Thesis</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   <div class="intro">
       <h1>Mahmudul Hassan Shuvo</h1>
-      <p>I’m a computer science graduate of BRAC University with three IEEE conference papers in deep learning, covering autism detection from facial images, image captioning, and visual orientation matching. I publish as Mahmudul Hassan.</p>
-      <p>I work as a software QA engineer at Enosis Solutions in Dhaka, and I’d like to talk about research opportunities in machine learning and computer vision.</p>
+      <p>I’m seeking a PhD to research how AI systems, from medical imaging models to AI agents, can be tested and made reliable under real-world conditions.</p>
+      <p>I have three IEEE conference papers in deep learning, a computer science degree from BRAC University, and nearly two years as a software QA engineer at Enosis Solutions in Dhaka. I publish as Mahmudul Hassan.</p>
       <div class="acts"><a href="#publications">Read the papers</a><a href="https://scholar.google.com/citations?user=w-OlwzEAAAAJ&amp;hl=en">Google Scholar</a><a href="https://ieeexplore.ieee.org/author/37089710276">IEEE Xplore</a></div>
   </div>
   <img src="img/graduation.jpg" width="1300" height="1282" alt="Mahmudul in a blue graduation gown, throwing a cap into the sky">
 </header>
 
 <main>
+<section class="band interests">
+  <h2>Research interests</h2>
+  <ul><li><b>Reliable AI</b>Robustness, domain shift and uncertainty</li><li><b>Computer vision</b>Medical image analysis</li><li><b>Testing and AI</b>Testing machine learning systems, and AI for software engineering</li><li><b>Language</b>Natural language processing</li></ul>
+</section>
+
 <section class="band" id="publications">
   <h2>Conference publications</h2>
   <ol class="pubs">
@@ -95,6 +104,7 @@ footer p{margin-top:10px;max-width:60ch}
       <p class="soft by">Muhammad Samsuddin, Mohammad Sanaullah, <b>Mahmudul Hassan</b></p>
       <p class="soft">International Conference on Electrical, Computer and Communication Engineering (ECCE), Chittagong, Bangladesh</p>
       <p>Predicts whether two objects point the same way, a CAPTCHA type the paper describes as previously unsolved. The dataset was purpose-built, collected with Playwright and annotated in Django. The model reached 98.83% accuracy.</p>
+      <p><b>My part:</b> I ran the Siamese network experiments and the evaluation, and presented the paper at ECCE 2025.</p>
       <ul class="flow" aria-label="Method"><li>Image pair</li><li>Siamese network, contrastive loss</li><li>Learned distance</li><li>Aligned or not</li></ul>
       <div class="go"><a href="https://doi.org/10.1109/ECCE64574.2025.11013318">Read on IEEE Xplore</a>
       <details><summary>BibTeX</summary><pre>@inproceedings{samsuddin2025matchkey,
@@ -109,7 +119,8 @@ footer p{margin-top:10px;max-width:60ch}
       <h3>Comparative Study of Deep Learning Models for Autism Diagnosis in Children Using Image Analysis</h3>
       <p class="soft by"><b>Mahmudul Hassan</b>, Tania Sultana Tamanna, Razin Sumyta Monsoor, Shehrin Hoque, Rageeb Mohammad Ridwan, Md. Ashraful Alam</p>
       <p class="soft">IEEE International Women in Engineering Conference on Electrical and Computer Engineering (WIECON-ECE), Chennai, India</p>
-      <p>First-author paper. Compares VGG16, VGG19, MobileNet and EfficientNetB4, each pretrained on large image sets and refined on children’s facial images, to find which best supports early autism detection.</p>
+      <p>Compares VGG16, VGG19, MobileNet and EfficientNetB4, each pretrained on large image sets and refined on children’s facial images, to find which best supports early autism detection.</p>
+      <p><b>My part:</b> I was first author and led the team of five students.</p>
       <ul class="flow" aria-label="Method"><li>Facial image</li><li>Pretrained CNN</li><li>Refined on autism data</li><li>Model comparison</li></ul>
       <div class="go"><a href="https://doi.org/10.1109/WIECON-ECE64149.2024.10914940">Read on IEEE Xplore</a><a href="https://github.com/MahmudShuvo/Autism-Detection-Deep-Learning-Models-for-Image-Dataset-and-Machine-Learning-for-Behavior-Dataset-">Code</a>
       <details><summary>BibTeX</summary><pre>@inproceedings{hassan2024autism,
@@ -124,6 +135,7 @@ footer p{margin-top:10px;max-width:60ch}
       <p class="soft by">Mahmudul Hasan, Sara Jerin Prithila, Tamim Al Ahasan, <b>Mahmudul Hassan</b>, Abid Hossain, Sania Azhmee Bhuiyan, Annajiat Alim Rasel</p>
       <p class="soft">26th International Conference on Computer and Information Technology (ICCIT)</p>
       <p>Combines a convolutional network that reads the image with an LSTM that writes the caption, trained on the Flickr8k dataset. One use is describing images for people with visual impairments.</p>
+      <p><b>My part:</b> I built the VGG16 and LSTM pipeline, ran the evaluation (BLEU-1 0.53, BLEU-2 0.31), and presented the paper at ICCIT 2023.</p>
       <ul class="flow" aria-label="Method"><li>Photo</li><li>VGG16 features</li><li>LSTM</li><li>Caption</li></ul>
       <div class="go"><a href="https://doi.org/10.1109/ICCIT60459.2023.10441058">Read on IEEE Xplore</a><a href="https://github.com/MahmudShuvo/Image-captioning-using-Deep-Learning">Code</a>
       <details><summary>BibTeX</summary><pre>@inproceedings{hasan2023caption,
@@ -168,40 +180,41 @@ footer p{margin-top:10px;max-width:60ch}
   <div><h2>Education and experience</h2>
     <ol class="time dated">
       <li><time>Feb 2025 –<br>present</time><div><b>Software QA engineer</b>Enosis Solutions, Dhaka</div></li>
-      <li><time>Nov 2024 –<br>Jan 2025</time><div><b>Software QA and operations intern</b>Truck Lagbe</div></li>
+      <li><time>Nov 2024 –<br>Jan 2025</time><div><b>Software QA and operations intern</b>Truck Lagbe, Dhaka. Tested web and mobile apps, and checked backend data with SQL.</div></li>
       <li><time>Feb – May 2024</time><div><b>Front-end intern</b>Banizzik.com. React and Tailwind CSS.</div></li>
       <li><time>2020–2024</time><div><b>BSc in Computer Science</b>BRAC University</div></li>
       <li><time>2017–2019</time><div><b>HSC in Science, GPA 4.92</b>BAF Shaheen College, Dhaka</div></li>
     </ol>
-    <p class="about"><b>Tools:</b> Python, TensorFlow and Keras, scikit-learn, FastAPI, Django, TypeScript, React, Playwright, JMeter, PostgreSQL, LaTeX and Git.</p>
-    <p class="about">Away from the desk, I played centre midfield for the BRAC University football team.</p></div>
-  <div><h2>Selected coursework</h2>
+    <p class="about"><b>Tools:</b> Python, TensorFlow and Keras, scikit-learn, TypeScript, SQL, React, Playwright, Postman, JMeter, CircleCI, AWS, Linux and Git.</p>
+    <p class="about"><b>Beyond work:</b> I captained the BRAC University football team, and volunteered in flood relief in Feni in 2024.</p></div>
+  <div><h2>Courses and course projects</h2>
     <ul class="time">
-      <li><b>Machine learning</b>Predicted La Liga match results from past seasons with KNN, SVM and naive Bayes. Solo project.<div class="go"><a href="https://github.com/MahmudShuvo/Laliga-match-prediction-using-Machine-Learning">Project</a></div></li>
-      <li><b>Distributed learning (CSE449)</b>Climate prediction and simulation, as a group project and paper.<div class="go"><a href="https://www.youtube.com/watch?v=nAcQv7nW7o4">Watch the video</a></div></li>
-      <li><b>Image captioning (CSE438)</b>Reviewed a survey paper on automatic image captioning, the subject of my 2023 paper.</li>
-      <li><b>3D design (CSE442)</b>Built a 3D football jersey designer with Three.js, as a group project.<div class="go"><a href="https://github.com/MahmudShuvo/3D-Jersey-Design">Code</a></div></li>
-      <li><b>Core computer science</b>Database systems, computer networking, software engineering and computer graphics, each with a project.</li>
+      <li><b>Applied Data Science for Practitioners</b>Reviewed a survey paper on automatic image captioning, the subject of my 2023 paper.</li>
+      <li><b>Parallel, Distributed, and High-Performance Computing</b>Team of four. Reviewed distributed learning for climate forecasting and proposed a full pipeline.<div class="go"><a href="https://www.youtube.com/watch?v=nAcQv7nW7o4">Watch the video</a></div></li>
+      <li><b>Natural Language-Driven UI/UX</b>Built a 3D football jersey designer with AI-assisted design, as a team project.<div class="go"><a href="https://github.com/MahmudShuvo/3D-Jersey-Design">Code</a></div></li>
+      <li><b>Computing foundations</b>Artificial Intelligence, Algorithms, Data Structures, Database Systems, Software Engineering, and System Analysis and Design.</li>
+      <li><b>Mathematics</b>Statistics and Probability, Linear Algebra and Fourier Analysis, and Discrete Mathematics.</li>
     </ul></div>
   <div><h2>My work at Enosis Solutions</h2>
     <p class="about">I test a web and desktop platform that healthcare practices use to run their day.</p>
     <ul class="time">
-      <li><b>Test automation</b>I write and maintain end-to-end tests in Playwright and TypeScript, covering task management, patient campaigns and team messaging.</li>
-      <li><b>Release testing</b>I check new features and fixes on staging before release, including online booking, payments and text messaging.</li>
-      <li><b>Finding the cause</b>When a regression run fails, I work out whether the product or the test is at fault, then document the defect or repair the test.</li>
+      <li><b>Test automation</b>I built a Playwright and TypeScript framework and automated more than 1,500 test cases, which cut the regression cycle by about 60%. The tests run in CI/CD.</li>
+      <li><b>Release testing</b>I own QA for clinical and billing workflows, working with a team across the US, India and Bangladesh. I also run API tests, load tests and SQL data checks.</li>
+      <li><b>Finding the cause</b>I’ve logged and tracked more than 200 defects. When a regression run fails, I work out whether the product or the test is at fault.</li>
     </ul></div>
-  <div><h2>Selected software</h2>
+  <div><h2>Independent projects</h2>
     <ul class="time">
+      <li><b>Mental health text classification</b>Sorts text into six classes using TF-IDF features. Logistic regression did best of four models, at 72% accuracy.<div class="go"><a href="https://github.com/MahmudShuvo/Sentiment-Analysis-using-ML">Code</a></div></li>
+      <li><b>La Liga match prediction</b>Predicts results from 1995–2021 match data, comparing KNN, SVM and naive Bayes.<div class="go"><a href="https://github.com/MahmudShuvo/Laliga-match-prediction-using-Machine-Learning">Project</a></div></li>
       <li><b>SAFF AI Football Hub</b>Football analytics for South Asia, with match prediction planned. In progress. Next.js and TypeScript.<div class="go"><a href="https://github.com/MahmudShuvo/South-Asian-Football-Federation-">Code</a></div></li>
       <li><b>OneSeven 17</b>A live online clothing shop, built from database to storefront. MongoDB, Express, React and Node.js.<div class="go"><a href="https://one-seven-17.vercel.app">Visit</a><a href="https://github.com/MahmudShuvo/OneSeven-17">Code</a></div></li>
-      <li><b>Phor leather store</b>A shop with an admin site for orders, stock and delivery, backed by automated tests. Python and Django.<div class="go"><a href="https://github.com/MahmudShuvo/Leather-store">Code</a></div></li>
     </ul>
     <p><a href="https://github.com/MahmudShuvo?tab=repositories">More on GitHub</a></p></div>
 </section>
 </main>
 
 <footer class="band blue" id="contact">
-  <h2>Get in touch</h2><p>I’d be glad to discuss any of these papers, or how I could contribute to your group’s work.</p>
+  <h2>Get in touch</h2><p>I’d be glad to discuss PhD openings, any of these papers, or how I could contribute to your group’s work.</p>
   <a class="mail" href="mailto:mhshuvo503948@gmail.com">mhshuvo503948@gmail.com</a>
   <div class="go"><a href="https://scholar.google.com/citations?user=w-OlwzEAAAAJ&amp;hl=en">Google Scholar</a><a href="https://ieeexplore.ieee.org/author/37089710276">IEEE Xplore</a><a href="https://www.linkedin.com/in/mahmudulhassanshuvo/">LinkedIn</a><a href="https://github.com/MahmudShuvo">GitHub</a></div>
 </footer>
